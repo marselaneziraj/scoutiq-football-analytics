@@ -1,0 +1,10 @@
+numpy>=1.26,<2.4
+pandas>=2.2,<3
+scikit-learn>=1.6,<1.9
+xgboost==3.0.4
+streamlit==1.59.2
+plotly>=6,<7
+mplsoccer==1.6.1
+statsbombpy==1.16.0
+requests>=2.32,<3
+threadpoolctl>=3
